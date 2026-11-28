@@ -1,0 +1,17 @@
+# Core Data & Visualization (EDA)
+numpy
+pandas
+openpyxl
+matplotlib
+seaborn
+
+# NLP & Machine Learning
+nltk
+scikit-learn
+joblib
+
+# Deep Learning (for BiLSTM in the notebook)
+tensorflow
+
+# Web App Deployment
+streamlit
